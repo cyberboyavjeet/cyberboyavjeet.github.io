@@ -3,7 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Avjeet Kumar</title>
+<title>Avjeet Kumar — Full-Stack Developer & Cybersecurity Engineer</title>
+<meta name="description" content="Portfolio of Avjeet Kumar — Pre-final year B.Tech CSE (Cyber Security Honors) student, full-stack developer, and cybersecurity enthusiast building secure, intelligent web applications.">
 <style>
 /* ── RESET & BASE ── */
 *{margin:0;padding:0;box-sizing:border-box;}
@@ -25,6 +26,7 @@ html{scroll-behavior:smooth;font-size:16px;}
   --red:#ff4b6e;
   --cyan:#4bf5ff;
   --purple:#9b6dff;
+  --gold:#ffd700;
   --border:rgba(255,255,255,0.06);
   --border2:rgba(255,255,255,0.11);
   --glass:rgba(255,255,255,0.03);
@@ -447,6 +449,300 @@ nav{
 .ach-title{font-size:0.85rem;font-weight:700;color:var(--white);margin-bottom:0.35rem;}
 .ach-desc{font-family:system-ui,sans-serif;font-size:0.8rem;color:var(--muted);line-height:1.6;}
 
+/* ── EXPERIENCE ── */
+#experience{background:var(--c0);}
+
+.exp-timeline{
+  position:relative;
+  padding-left:3rem;
+}
+.exp-timeline::before{
+  content:'';
+  position:absolute;
+  left:0;top:0;bottom:0;
+  width:1px;
+  background:linear-gradient(180deg,var(--lime),var(--border),transparent);
+}
+
+.exp-item{
+  position:relative;
+  padding:2.5rem;
+  background:var(--c1);
+  border:1px solid var(--border);
+  margin-bottom:1.5rem;
+  transition:all 0.3s;
+}
+.exp-item:hover{
+  background:var(--c2);
+  border-color:rgba(185,255,75,0.2);
+  transform:translateX(4px);
+}
+.exp-item::before{
+  content:'';
+  position:absolute;
+  left:-3rem;top:2.75rem;
+  width:12px;height:12px;
+  background:var(--c0);
+  border:2px solid var(--lime);
+  border-radius:50%;
+  transform:translateX(-50%);
+  box-shadow:0 0 12px rgba(185,255,75,0.3);
+}
+.exp-item::after{
+  content:'';
+  position:absolute;
+  left:-3rem;top:3.15rem;
+  width:2.65rem;height:1px;
+  background:var(--border);
+}
+
+.exp-role{
+  font-size:1.15rem;font-weight:700;
+  color:var(--white);margin-bottom:0.35rem;
+}
+.exp-company{
+  font-size:0.92rem;color:var(--lime);
+  margin-bottom:0.25rem;
+}
+.exp-meta{
+  font-size:0.7rem;color:var(--muted2);
+  letter-spacing:0.1em;text-transform:uppercase;
+  margin-bottom:1.25rem;
+  display:flex;align-items:center;gap:1rem;
+}
+.exp-type{
+  padding:0.2rem 0.6rem;
+  border:1px solid var(--border2);
+  font-size:0.62rem;
+  color:var(--muted);
+  letter-spacing:0.08em;
+}
+.exp-details{list-style:none;display:flex;flex-direction:column;gap:0.6rem;}
+.exp-details li{
+  font-family:system-ui,sans-serif;
+  font-size:0.88rem;color:var(--muted);line-height:1.7;
+  padding-left:1.25rem;
+  position:relative;
+}
+.exp-details li::before{
+  content:'▸';
+  position:absolute;left:0;
+  color:var(--lime);
+  font-size:0.75rem;
+}
+
+/* ── CERTIFICATIONS ── */
+#certifications{background:var(--c1);}
+
+.cert-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:1px;
+  background:var(--border);
+  border:1px solid var(--border);
+}
+
+.cert-card{
+  background:var(--c1);
+  padding:2.5rem 2rem;
+  position:relative;
+  overflow:hidden;
+  transition:all 0.3s;
+  display:flex;
+  flex-direction:column;
+}
+.cert-card:hover{
+  background:var(--c2);
+}
+.cert-card::before{
+  content:'';
+  position:absolute;
+  top:0;left:0;right:0;
+  height:2px;
+  background:linear-gradient(90deg,var(--lime),var(--cyan));
+  transform:scaleX(0);
+  transform-origin:left;
+  transition:transform 0.4s cubic-bezier(0.23,1,0.32,1);
+}
+.cert-card:hover::before{
+  transform:scaleX(1);
+}
+
+.cert-issuer{
+  display:inline-flex;
+  align-items:center;
+  gap:0.6rem;
+  margin-bottom:1.25rem;
+}
+.cert-issuer-icon{
+  width:40px;height:40px;
+  border:1px solid var(--border2);
+  display:flex;align-items:center;justify-content:center;
+  font-size:1.1rem;
+  background:var(--c2);
+  transition:all 0.3s;
+  flex-shrink:0;
+}
+.cert-card:hover .cert-issuer-icon{
+  border-color:var(--lime);
+  background:var(--lime3);
+  box-shadow:0 0 20px rgba(185,255,75,0.15);
+}
+.cert-issuer-name{
+  font-size:0.65rem;
+  color:var(--muted2);
+  letter-spacing:0.12em;
+  text-transform:uppercase;
+}
+
+.cert-name{
+  font-size:1.05rem;
+  font-weight:700;
+  color:var(--white);
+  margin-bottom:0.65rem;
+  line-height:1.3;
+}
+.cert-desc{
+  font-family:system-ui,sans-serif;
+  font-size:0.82rem;
+  color:var(--muted);
+  line-height:1.7;
+  flex:1;
+}
+.cert-badge{
+  display:inline-flex;
+  align-items:center;gap:0.5rem;
+  margin-top:1.25rem;
+  padding:0.35rem 0.75rem;
+  border:1px solid var(--border2);
+  font-size:0.62rem;
+  color:var(--muted);
+  letter-spacing:0.1em;
+  text-transform:uppercase;
+  align-self:flex-start;
+  transition:all 0.2s;
+}
+.cert-card:hover .cert-badge{
+  border-color:rgba(185,255,75,0.3);
+  color:var(--lime);
+}
+.cert-badge-dot{
+  width:5px;height:5px;
+  background:var(--lime);
+  border-radius:50%;
+}
+
+.cert-view-btn{
+  display:inline-flex;
+  align-items:center;gap:0.5rem;
+  margin-top:0.75rem;
+  padding:0.4rem 0.85rem;
+  background:transparent;
+  border:1px solid var(--border2);
+  color:var(--muted);
+  font-size:0.68rem;
+  font-family:'Courier New',monospace;
+  letter-spacing:0.08em;
+  text-transform:uppercase;
+  cursor:pointer;
+  transition:all 0.2s;
+  text-decoration:none;
+}
+.cert-view-btn:hover{
+  background:var(--lime3);
+  border-color:var(--lime);
+  color:var(--lime);
+}
+.cert-view-btn svg{transition:transform 0.2s;}
+.cert-view-btn:hover svg{transform:translateX(3px);}
+
+/* ── PDF VIEWER MODAL ── */
+.pdf-modal{
+  position:fixed;inset:0;
+  background:rgba(5,5,7,0.92);
+  backdrop-filter:blur(16px);
+  z-index:10000;
+  display:none;
+  align-items:center;
+  justify-content:center;
+  padding:2rem;
+}
+.pdf-modal.active{display:flex;}
+.pdf-modal-inner{
+  width:100%;max-width:900px;
+  height:85vh;
+  background:var(--c1);
+  border:1px solid var(--border2);
+  border-radius:2px;
+  overflow:hidden;
+  display:flex;
+  flex-direction:column;
+  position:relative;
+  animation:modalIn 0.3s cubic-bezier(0.23,1,0.32,1);
+}
+@keyframes modalIn{0%{opacity:0;transform:scale(0.95) translateY(10px);}100%{opacity:1;transform:none;}}
+.pdf-modal-bar{
+  background:var(--c2);
+  padding:0.75rem 1.25rem;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  border-bottom:1px solid var(--border);
+  flex-shrink:0;
+}
+.pdf-modal-title{
+  font-size:0.72rem;
+  color:var(--muted);
+  letter-spacing:0.1em;
+  text-transform:uppercase;
+}
+.pdf-modal-close{
+  width:32px;height:32px;
+  background:transparent;
+  border:1px solid var(--border2);
+  color:var(--muted);
+  font-size:1rem;
+  cursor:pointer;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  transition:all 0.2s;
+  font-family:'Courier New',monospace;
+}
+.pdf-modal-close:hover{
+  background:var(--red);
+  border-color:var(--red);
+  color:var(--white);
+}
+.pdf-modal-body{
+  flex:1;
+  overflow:hidden;
+}
+.pdf-modal-body iframe{
+  width:100%;
+  height:100%;
+  border:none;
+}
+.pdf-modal-empty{
+  flex:1;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  gap:1rem;
+  color:var(--muted);
+}
+.pdf-modal-empty-icon{
+  font-size:3rem;
+  opacity:0.3;
+}
+.pdf-modal-empty p{
+  font-family:system-ui,sans-serif;
+  font-size:0.9rem;
+  text-align:center;
+  line-height:1.6;
+}
+
 /* ── CONTACT ── */
 #contact{background:var(--c0);}
 
@@ -521,6 +817,8 @@ footer{
 /* ── RESPONSIVE ── */
 @media(max-width:960px){
   nav{padding:1rem 1.5rem;}
+  .nav-r{gap:1.2rem;}
+  .nav-r a{font-size:0.65rem;letter-spacing:0.08em;}
   #hero{flex-direction:column;padding:100px 1.5rem 60px;gap:3rem;}
   .hero-right{width:100%;margin-left:0;}
   .wrap{padding:0 1.5rem;}
@@ -533,6 +831,12 @@ footer{
   .proj-n{font-size:2rem;}
   .contact-grid{grid-template-columns:1fr;}
   .ach-row{grid-template-columns:1fr;}
+  .cert-grid{grid-template-columns:1fr;}
+  .exp-timeline{padding-left:2rem;}
+  .exp-timeline::before{left:0;}
+  .exp-item::before{left:-2rem;}
+  .exp-item::after{left:-2rem;width:1.65rem;}
+  .pdf-modal-inner{height:70vh;max-width:100%;}
   footer{padding:1.25rem 1.5rem;flex-direction:column;gap:0.4rem;text-align:center;}
 }
 </style>
@@ -551,6 +855,8 @@ footer{
     <a href="#about">About</a>
     <a href="#skills">Skills</a>
     <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#certifications">Certifications</a>
     <a href="#contact">Contact</a>
     <div class="nav-dot"></div>
   </div>
@@ -561,7 +867,7 @@ footer{
   <div class="hero-left">
     <div class="hero-eyebrow">
       <div class="nav-dot"></div>
-      AVAILABLE FOR INTERNSHIP
+      AVAILABLE FOR OPPORTUNITIES
       <span>// 2026</span>
     </div>
 
@@ -570,10 +876,10 @@ footer{
       <span class="stroke">KUMAR</span>
     </h1>
 
-    <p class="hero-role">CYBERSECURITY &amp; AI/ML ENGINEER · PRAYAGRAJ, IN</p>
+    <p class="hero-role">FULL-STACK DEVELOPER &amp; CYBERSECURITY ENGINEER · PRAYAGRAJ, IN</p>
 
     <p class="hero-desc">
-      <strong>2nd Year B.Tech CSE</strong> at UCER Prayagraj. Building intelligent security systems at the intersection of machine learning and offensive security. <strong>94% model accuracy</strong> on threat detection. Top 10% on LeetCode.
+      <strong>Pre-final year B.Tech CSE (Cyber Security Honors)</strong> at UCER Prayagraj. Building secure, full-stack web applications with <strong>React, Next.js &amp; FastAPI</strong>. Passionate about bridging the gap between <strong>offensive security</strong> and <strong>modern web development</strong>.
     </p>
 
     <div class="hero-ctas">
@@ -597,40 +903,40 @@ footer{
         <br>
         <div><span class="tl-cmd">$ </span><span class="tl-key">cat</span> <span class="tl-str">profile.json</span></div>
         <div><span class="tl-dim">{</span></div>
-        <div>&nbsp;&nbsp;<span class="tl-key">"role"</span>: <span class="tl-str">"CSE Student"</span>,</div>
-        <div>&nbsp;&nbsp;<span class="tl-key">"year"</span>: <span class="tl-num">2</span>,</div>
-        <div>&nbsp;&nbsp;<span class="tl-key">"focus"</span>: [<span class="tl-str">"CyberSec"</span>, <span class="tl-str">"AI/ML"</span>],</div>
-        <div>&nbsp;&nbsp;<span class="tl-key">"accuracy"</span>: <span class="tl-num">94</span>,</div>
-        <div>&nbsp;&nbsp;<span class="tl-key">"dsa_solved"</span>: <span class="tl-num">200</span>,</div>
-        <div>&nbsp;&nbsp;<span class="tl-key">"ctf_active"</span>: <span class="tl-val">true</span></div>
+        <div>&nbsp;&nbsp;<span class="tl-key">"role"</span>: <span class="tl-str">"CSE Student (CyberSec Honors)"</span>,</div>
+        <div>&nbsp;&nbsp;<span class="tl-key">"year"</span>: <span class="tl-num">3</span>,</div>
+        <div>&nbsp;&nbsp;<span class="tl-key">"stack"</span>: [<span class="tl-str">"React"</span>, <span class="tl-str">"Next.js"</span>, <span class="tl-str">"FastAPI"</span>],</div>
+        <div>&nbsp;&nbsp;<span class="tl-key">"security"</span>: [<span class="tl-str">"OWASP"</span>, <span class="tl-str">"PenTest"</span>],</div>
+        <div>&nbsp;&nbsp;<span class="tl-key">"certs"</span>: [<span class="tl-str">"NPTEL"</span>, <span class="tl-str">"IBM AI"</span>],</div>
+        <div>&nbsp;&nbsp;<span class="tl-key">"projects"</span>: <span class="tl-num">3</span></div>
         <div><span class="tl-dim">}</span></div>
         <br>
         <div><span class="tl-cmd">$ </span><span class="tl-key">status</span></div>
-        <div><span class="tl-val">open_to_internships</span> <span class="tl-dim">✓</span><span class="cursor-blink"></span></div>
+        <div><span class="tl-val">open_to_opportunities</span> <span class="tl-dim">✓</span><span class="cursor-blink"></span></div>
       </div>
     </div>
 
     <div class="stat-pills">
       <div class="stat-pill">
         <div>
-          <div class="sp-label">ML Model Accuracy</div>
-          <div class="sp-bar"><div class="sp-fill" data-w="94" style="width:0%"></div></div>
+          <div class="sp-label">Full-Stack Projects</div>
+          <div class="sp-bar"><div class="sp-fill" data-w="100" style="width:0%"></div></div>
         </div>
-        <div class="sp-val">94%</div>
+        <div class="sp-val">3</div>
       </div>
       <div class="stat-pill">
         <div>
-          <div class="sp-label">False Positive Reduction</div>
-          <div class="sp-bar"><div class="sp-fill" data-w="35" style="width:0%"></div></div>
+          <div class="sp-label">Certifications Earned</div>
+          <div class="sp-bar"><div class="sp-fill" data-w="100" style="width:0%"></div></div>
         </div>
-        <div class="sp-val">-35%</div>
+        <div class="sp-val">2</div>
       </div>
       <div class="stat-pill">
         <div>
-          <div class="sp-label">LeetCode Percentile</div>
-          <div class="sp-bar"><div class="sp-fill" data-w="90" style="width:0%"></div></div>
+          <div class="sp-label">Daily LeetCode Practice</div>
+          <div class="sp-bar"><div class="sp-fill" data-w="85" style="width:0%"></div></div>
         </div>
-        <div class="sp-val">Top 10%</div>
+        <div class="sp-val">Java</div>
       </div>
     </div>
   </div>
@@ -648,13 +954,13 @@ footer{
       <div class="bcard bc-intro">
         <div class="bc-title">INTRODUCTION</div>
         <p class="bc-body">
-          I'm a <strong>second-year B.Tech Computer Science</strong> student at United College of Engineering and Research, Prayagraj. My work lives at the intersection of <strong>offensive security</strong> and <strong>machine learning</strong> — building systems that are both intelligent and resilient.<br><br>
-          I've shipped a real-time threat detection system with 94% accuracy, conducted OWASP-based penetration testing, and built crypto market analytics tools. Active in CTF competitions and open-source security research.
+          I'm a <strong>pre-final year B.Tech Computer Science (Cyber Security Honors)</strong> student at United College of Engineering and Research, Prayagraj. My work bridges <strong>full-stack web development</strong> and <strong>offensive security</strong> — building applications that are both powerful and resilient.<br><br>
+          I've shipped full-stack apps with <strong>React, Next.js, and FastAPI</strong>, conducted OWASP-based security assessments, and earned certifications from <strong>NPTEL and IBM</strong>. I maintain a consistent daily coding practice on LeetCode in Java, focusing on dynamic programming, sliding window, greedy, and graph-based problems.
         </p>
         <div class="interest-chips" style="margin-top:1.25rem;">
-          <span class="chip">Cybersecurity Research</span>
-          <span class="chip">AI/ML Engineering</span>
-          <span class="chip">CTF Competitions</span>
+          <span class="chip">Full-Stack Development</span>
+          <span class="chip">Cybersecurity</span>
+          <span class="chip">Machine Learning</span>
           <span class="chip">Competitive Programming</span>
           <span class="chip">Open Source</span>
         </div>
@@ -667,24 +973,24 @@ footer{
 
       <div class="bcard bc-edu">
         <div class="bc-title">EDUCATION</div>
-        <div class="bc-body"><strong>B.Tech CSE</strong><br>UCER Prayagraj<br><span style="color:var(--muted2);font-size:0.8rem;">Sep 2024 – Oct 2028</span></div>
+        <div class="bc-body"><strong>B.Tech CSE (Cyber Security Honors)</strong><br>UCER Prayagraj<br><span style="color:var(--muted2);font-size:0.8rem;">Aug 2024 – May 2028</span></div>
       </div>
 
       <div class="bcard bc-stat1">
-        <div class="bc-num">200+</div>
-        <div class="bc-label">DSA Problems</div>
-      </div>
-      <div class="bcard bc-stat2">
-        <div class="bc-num">94%</div>
-        <div class="bc-label">ML Accuracy</div>
-      </div>
-      <div class="bcard bc-stat3">
         <div class="bc-num">3</div>
         <div class="bc-label">Projects Built</div>
       </div>
+      <div class="bcard bc-stat2">
+        <div class="bc-num">2</div>
+        <div class="bc-label">Certifications</div>
+      </div>
+      <div class="bcard bc-stat3">
+        <div class="bc-num">6</div>
+        <div class="bc-label">Tech Stacks</div>
+      </div>
       <div class="bcard bc-stat4">
-        <div class="bc-num">Top<br>10%</div>
-        <div class="bc-label">LeetCode</div>
+        <div class="bc-num">GDG</div>
+        <div class="bc-label">Hackathon Selected</div>
       </div>
 
       <div class="bcard bc-interests">
@@ -706,90 +1012,100 @@ footer{
     <div class="skills-container">
       <div class="skill-block sr d1">
         <div class="sb-head">
-          <span class="sb-title">Cybersecurity</span>
-          <span class="sb-count">5 skills</span>
+          <span class="sb-title">Languages</span>
+          <span class="sb-count">6 langs</span>
         </div>
         <div class="skill-tags">
-          <span class="stag">Penetration Testing</span>
-          <span class="stag">OWASP Top 10</span>
-          <span class="stag">Vuln Assessment</span>
-          <span class="stag">Network Security</span>
-          <span class="stag">Cybercrime Investigation</span>
+          <span class="stag">Java</span>
+          <span class="stag">Python</span>
+          <span class="stag">C</span>
+          <span class="stag">C++</span>
+          <span class="stag">JavaScript</span>
+          <span class="stag">SQL</span>
         </div>
       </div>
 
       <div class="skill-block sr d2">
         <div class="sb-head">
-          <span class="sb-title">AI / ML</span>
-          <span class="sb-count">7 skills</span>
+          <span class="sb-title">Frontend</span>
+          <span class="sb-count">6 skills</span>
         </div>
         <div class="skill-tags">
-          <span class="stag">TensorFlow</span>
-          <span class="stag">PyTorch</span>
-          <span class="stag">Scikit-learn</span>
-          <span class="stag">Deep Learning</span>
-          <span class="stag">Neural Networks</span>
-          <span class="stag">Pandas</span>
-          <span class="stag">NumPy</span>
+          <span class="stag">React.js</span>
+          <span class="stag">Next.js</span>
+          <span class="stag">Vite</span>
+          <span class="stag">HTML5</span>
+          <span class="stag">CSS3</span>
+          <span class="stag">Tailwind CSS</span>
         </div>
       </div>
 
       <div class="skill-block sr d3">
         <div class="sb-head">
-          <span class="sb-title">Security Tools</span>
-          <span class="sb-count">7 tools</span>
+          <span class="sb-title">Backend</span>
+          <span class="sb-count">4 skills</span>
         </div>
         <div class="skill-tags">
-          <span class="stag">Metasploit</span>
-          <span class="stag">Burp Suite</span>
-          <span class="stag">Wireshark</span>
-          <span class="stag">Nmap</span>
-          <span class="stag">Kali Linux</span>
-          <span class="stag">OWASP ZAP</span>
-          <span class="stag">John the Ripper</span>
+          <span class="stag">FastAPI</span>
+          <span class="stag">Flask</span>
+          <span class="stag">Node.js</span>
+          <span class="stag">REST APIs</span>
         </div>
       </div>
 
       <div class="skill-block sr d4">
         <div class="sb-head">
-          <span class="sb-title">Languages</span>
-          <span class="sb-count">5 langs</span>
+          <span class="sb-title">Machine Learning</span>
+          <span class="sb-count">10 skills</span>
         </div>
         <div class="skill-tags">
-          <span class="stag">Python</span>
-          <span class="stag">C / C++</span>
-          <span class="stag">Java</span>
-          <span class="stag">SQL</span>
-          <span class="stag">Bash / Shell</span>
+          <span class="stag">scikit-learn</span>
+          <span class="stag">Linear Regression</span>
+          <span class="stag">Logistic Regression</span>
+          <span class="stag">Random Forest</span>
+          <span class="stag">Decision Trees</span>
+          <span class="stag">Model Training</span>
+          <span class="stag">Feature Engineering</span>
+          <span class="stag">NumPy</span>
+          <span class="stag">pandas</span>
+          <span class="stag">Matplotlib</span>
         </div>
       </div>
 
       <div class="skill-block sr d5">
         <div class="sb-head">
-          <span class="sb-title">Dev Tools</span>
-          <span class="sb-count">6 tools</span>
+          <span class="sb-title">Cybersecurity</span>
+          <span class="sb-count">12 skills</span>
         </div>
         <div class="skill-tags">
-          <span class="stag">Git / GitHub</span>
-          <span class="stag">Docker</span>
-          <span class="stag">Linux / Unix</span>
-          <span class="stag">VS Code</span>
-          <span class="stag">Jupyter Notebook</span>
-          <span class="stag">Virtual Machines</span>
+          <span class="stag">OWASP Top 10</span>
+          <span class="stag">SQL Injection</span>
+          <span class="stag">XSS</span>
+          <span class="stag">CSRF Testing</span>
+          <span class="stag">Burp Suite</span>
+          <span class="stag">Wireshark</span>
+          <span class="stag">Nmap</span>
+          <span class="stag">Metasploit</span>
+          <span class="stag">Kali Linux</span>
+          <span class="stag">Network Security</span>
+          <span class="stag">Vulnerability Assessment</span>
+          <span class="stag">Penetration Testing</span>
         </div>
       </div>
 
       <div class="skill-block sr d6">
         <div class="sb-head">
-          <span class="sb-title">Core Competencies</span>
-          <span class="sb-count">5 areas</span>
+          <span class="sb-title">Developer Tools</span>
+          <span class="sb-count">7 tools</span>
         </div>
         <div class="skill-tags">
-          <span class="stag">Data Structures</span>
-          <span class="stag">Algorithms</span>
-          <span class="stag">Cryptography</span>
-          <span class="stag">Incident Response</span>
-          <span class="stag">Currency Analysis</span>
+          <span class="stag">Git</span>
+          <span class="stag">GitHub</span>
+          <span class="stag">Vercel</span>
+          <span class="stag">Render</span>
+          <span class="stag">VS Code</span>
+          <span class="stag">Linux</span>
+          <span class="stag">Postman</span>
         </div>
       </div>
     </div>
@@ -808,53 +1124,55 @@ footer{
       <div class="proj-item sr">
         <div class="proj-n">01</div>
         <div class="proj-main">
-          <div class="proj-meta">FEATURED · AI/ML · CYBERSECURITY · 2024</div>
-          <h3 class="proj-title">AI-Powered Cybersecurity<br>Threat Detection System</h3>
-          <p class="proj-desc">Developed a machine learning model detecting network anomalies in real-time using deep neural networks. Processed 100,000+ network packets. Achieved 94% detection accuracy and reduced false positives by 35% through ensemble learning techniques.</p>
+          <div class="proj-meta">FEATURED · FULL-STACK · AI/ML · 2026</div>
+          <h3 class="proj-title">CyberInbox — Spam<br>Detection Web App</h3>
+          <p class="proj-desc">Engineered a full-stack spam classification application with a React/Vite frontend and a FastAPI backend integrated with a scikit-learn model. Implemented a continual learning pipeline that retrains the classifier incrementally on new labeled data without full redeployment. Deployed frontend on Vercel and backend on Render.</p>
           <div class="proj-stack">
-            <span class="ptag">Python</span><span class="ptag">TensorFlow</span><span class="ptag">Scikit-learn</span><span class="ptag">Deep Neural Networks</span><span class="ptag">Ensemble Learning</span>
+            <span class="ptag">React</span><span class="ptag">Vite</span><span class="ptag">FastAPI</span><span class="ptag">scikit-learn</span><span class="ptag">Vercel</span><span class="ptag">Render</span>
           </div>
           <div class="proj-metrics">
-            <div class="pmet"><span>94%</span> Detection Accuracy</div>
-            <div class="pmet"><span>-35%</span> False Positives</div>
-            <div class="pmet"><span>100K+</span> Packets Analyzed</div>
+            <div class="pmet"><span>REST API</span> Architecture</div>
+            <div class="pmet"><span>Continual</span> Learning Pipeline</div>
+            <div class="pmet"><span>Real-time</span> Classification</div>
           </div>
         </div>
-        <a href="https://github.com/cyberboyavjeet" target="_blank" class="proj-arrow">↗</a>
+        <a href="https://github.com/cyberboyavjeet/CyberInbox" target="_blank" class="proj-arrow">↗</a>
       </div>
 
       <div class="proj-item sr d1">
         <div class="proj-n">02</div>
         <div class="proj-main">
-          <div class="proj-meta">CYBERSECURITY · PENTESTING · 2024</div>
-          <h3 class="proj-title">Vulnerability Assessment &amp;<br>Penetration Testing Lab</h3>
-          <p class="proj-desc">Comprehensive penetration testing environment using OWASP-based security assessments. Automated scanning processes reduced testing time by 40%. Simulated real-world attacks including SQL injection, XSS, and privilege escalation.</p>
+          <div class="proj-meta">CYBERSECURITY · PENTESTING · OWASP · 2026</div>
+          <h3 class="proj-title">DVWA Security Lab — Web<br>Vulnerability Assessment</h3>
+          <p class="proj-desc">Configured and deployed the Damn Vulnerable Web Application in an isolated lab environment. Performed manual security testing across SQL Injection, XSS, CSRF, and Command Injection modules at multiple difficulty levels. Documented exploitation methodology and remediation strategies mapped to OWASP Top 10 categories.</p>
           <div class="proj-stack">
-            <span class="ptag">Kali Linux</span><span class="ptag">Metasploit</span><span class="ptag">Burp Suite</span><span class="ptag">OWASP ZAP</span><span class="ptag">Nmap</span>
+            <span class="ptag">DVWA</span><span class="ptag">Burp Suite</span><span class="ptag">OWASP Top 10</span><span class="ptag">SQL Injection</span><span class="ptag">XSS</span><span class="ptag">CSRF</span>
           </div>
           <div class="proj-metrics">
-            <div class="pmet"><span>-40%</span> Testing Time</div>
-            <div class="pmet"><span>3+</span> Attack Vectors</div>
+            <div class="pmet"><span>4+</span> Vuln Categories</div>
+            <div class="pmet"><span>OWASP</span> Mapped</div>
+            <div class="pmet"><span>Multi-level</span> Testing</div>
           </div>
         </div>
-        <a href="https://github.com/cyberboyavjeet" target="_blank" class="proj-arrow">↗</a>
+        <a href="https://github.com/cyberboyavjeet/DVWA-Vulnerability-Assessment-Lab" target="_blank" class="proj-arrow">↗</a>
       </div>
 
       <div class="proj-item sr d2">
         <div class="proj-n">03</div>
         <div class="proj-main">
-          <div class="proj-meta">DATA ANALYTICS · PYTHON · 2024</div>
-          <h3 class="proj-title">Cryptocurrency Market<br>Analysis System</h3>
-          <p class="proj-desc">Real-time cryptocurrency tracking system with predictive algorithms and interactive data visualization dashboards. Live market monitoring and trend forecasting using statistical models and visual analytics.</p>
+          <div class="proj-meta">FULL-STACK · DATA VIZ · ANALYTICS · 2026</div>
+          <h3 class="proj-title">Crypto Fee Prediction —<br>Full-Stack Analytics App</h3>
+          <p class="proj-desc">Built a full-stack cryptocurrency transaction fee prediction application with a FastAPI backend and Next.js frontend. Designed a retro terminal-inspired interface with CRT and glassmorphism styling. Integrated Recharts to visualize historical transaction fee trends alongside model-generated predictions.</p>
           <div class="proj-stack">
-            <span class="ptag">Python</span><span class="ptag">Pandas</span><span class="ptag">Matplotlib</span><span class="ptag">Predictive Algorithms</span><span class="ptag">Real-time Data</span>
+            <span class="ptag">Next.js</span><span class="ptag">FastAPI</span><span class="ptag">Recharts</span><span class="ptag">Python</span><span class="ptag">CRT Design</span>
           </div>
           <div class="proj-metrics">
-            <div class="pmet"><span>Live</span> Market Data</div>
-            <div class="pmet"><span>Real-time</span> Forecasting</div>
+            <div class="pmet"><span>Interactive</span> Visualization</div>
+            <div class="pmet"><span>Predictive</span> Analytics</div>
+            <div class="pmet"><span>Retro</span> UI Design</div>
           </div>
         </div>
-        <a href="https://github.com/cyberboyavjeet" target="_blank" class="proj-arrow">↗</a>
+        <a href="https://github.com/cyberboyavjeet/Crypto-currency-transation-analysis" target="_blank" class="proj-arrow">↗</a>
       </div>
     </div>
 
@@ -862,18 +1180,127 @@ footer{
     <div class="ach-row sr">
       <div class="ach-card">
         <div class="ach-icon">🏆</div>
-        <div class="ach-title">Top 10% — LeetCode</div>
-        <div class="ach-desc">200+ DSA problems solved with top runtime percentile across competitive coding platforms</div>
+        <div class="ach-title">GDG Hackathon — Selected</div>
+        <div class="ach-desc">Selected for the Google Developer Groups (GDG) Hackathon, competing among shortlisted teams nationwide</div>
       </div>
       <div class="ach-card">
-        <div class="ach-icon">🌐</div>
-        <div class="ach-title">Open Source Contributor</div>
-        <div class="ach-desc">Active contributor to open-source security tools and ML projects on GitHub</div>
+        <div class="ach-icon">💻</div>
+        <div class="ach-title">Daily LeetCode Practice</div>
+        <div class="ach-desc">Consistent daily coding practice in Java — DP, sliding window, greedy, and graph-based problems</div>
       </div>
       <div class="ach-card">
-        <div class="ach-icon">⚔️</div>
-        <div class="ach-title">CTF Competitor</div>
-        <div class="ach-desc">Active participant in Capture The Flag competitions, building real offensive security skills</div>
+        <div class="ach-icon">🚀</div>
+        <div class="ach-title">LearnAble — Cleared Selection</div>
+        <div class="ach-desc">Cleared internal selection rounds with LearnAble, an accessibility-focused EdTech platform</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── EXPERIENCE ── -->
+<section id="experience" class="sec">
+  <div class="wrap">
+    <div class="sec-label sr">
+      <span class="sec-num">04 // EXPERIENCE</span>
+      <div class="sec-line"></div>
+    </div>
+
+    <div class="exp-timeline">
+      <div class="exp-item sr">
+        <div class="exp-role">Selection Candidate</div>
+        <div class="exp-company">LearnAble — Accessibility-Focused EdTech Platform</div>
+        <div class="exp-meta">
+          <span>2026</span>
+          <span class="exp-type">SELECTION PROCESS</span>
+        </div>
+        <ul class="exp-details">
+          <li>Cleared internal selection rounds with LearnAble, an accessibility-focused EdTech platform</li>
+          <li>Advanced past the initial evaluation stage, demonstrating technical competency and problem-solving skills</li>
+          <li>Engaged with real-world EdTech challenges focused on building inclusive, accessible digital learning solutions</li>
+        </ul>
+      </div>
+
+      <div class="exp-item sr d1">
+        <div class="exp-role">Hackathon Participant</div>
+        <div class="exp-company">Google Developer Groups (GDG) — Hackathon</div>
+        <div class="exp-meta">
+          <span>2026</span>
+          <span class="exp-type">HACKATHON</span>
+        </div>
+        <ul class="exp-details">
+          <li>Selected for the Google Developer Groups (GDG) Hackathon among shortlisted teams</li>
+          <li>Competed in a high-pressure, time-constrained environment solving real-world development challenges</li>
+          <li>Collaborated with teammates to architect and deliver a functional prototype within the hackathon timeframe</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── CERTIFICATIONS ── -->
+<section id="certifications" class="sec">
+  <div class="wrap">
+    <div class="sec-label sr">
+      <span class="sec-num">05 // CERTIFICATIONS</span>
+      <div class="sec-line"></div>
+    </div>
+
+    <div class="cert-grid">
+      <div class="cert-card sr d1">
+        <div class="cert-issuer">
+          <div class="cert-issuer-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+          </div>
+          <span class="cert-issuer-name">NPTEL</span>
+        </div>
+        <div class="cert-name">Advanced Computer Networks</div>
+        <div class="cert-desc">Comprehensive certification covering advanced networking concepts, protocols, architectures, and network security fundamentals through India's premier online learning platform.</div>
+        <div class="cert-badge">
+          <div class="cert-badge-dot"></div>
+          Verified Certification
+        </div>
+        <button class="cert-view-btn" onclick="openPDF('certificates/nptel_advanced_computer_networks.pdf','NPTEL — Advanced Computer Networks')">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+          View Certificate →
+        </button>
+      </div>
+
+      <div class="cert-card sr d2">
+        <div class="cert-issuer">
+          <div class="cert-issuer-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+          </div>
+          <span class="cert-issuer-name">IBM</span>
+        </div>
+        <div class="cert-name">Artificial Intelligence</div>
+        <div class="cert-desc">Industry-recognized certification from IBM covering AI fundamentals, machine learning concepts, neural networks, and practical applications of artificial intelligence in enterprise solutions.</div>
+        <div class="cert-badge">
+          <div class="cert-badge-dot"></div>
+          Verified Certification
+        </div>
+        <button class="cert-view-btn" onclick="openPDF('certificates/ibm_artificial_intelligence.pdf','IBM — Artificial Intelligence')">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+          View Certificate →
+        </button>
+      </div>
+
+      <div class="cert-card sr d3">
+        <div class="cert-issuer">
+          <div class="cert-issuer-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <span class="cert-issuer-name">Google</span>
+        </div>
+        <div class="cert-name">GDG Hackathon — Selected</div>
+        <div class="cert-desc">Selected for the prestigious Google Developer Groups Hackathon, competing among shortlisted teams in a national-level competitive coding and development event.</div>
+        <div class="cert-badge">
+          <div class="cert-badge-dot"></div>
+          Hackathon Selection
+        </div>
+        <button class="cert-view-btn" onclick="openPDF('certificates/gdg_hackathon.pdf','Google — GDG Hackathon Selection')">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+          View Certificate →
+        </button>
       </div>
     </div>
   </div>
@@ -883,7 +1310,7 @@ footer{
 <section id="contact" class="sec">
   <div class="wrap">
     <div class="sec-label sr">
-      <span class="sec-num">04 // CONTACT</span>
+      <span class="sec-num">06 // CONTACT</span>
       <div class="sec-line"></div>
     </div>
 
@@ -894,7 +1321,7 @@ footer{
           <span class="stroke">BUILD</span><br>
           <span class="lime">SOMETHING.</span>
         </div>
-        <p class="contact-sub">Open to internships, research collaborations, and interesting projects in cybersecurity and AI/ML. Let's connect and build something impactful.</p>
+        <p class="contact-sub">Open to internships, research collaborations, and interesting projects in full-stack development and cybersecurity. Let's connect and build something impactful.</p>
       </div>
 
       <div class="contact-right">
@@ -934,6 +1361,36 @@ footer{
           </div>
           <div class="clink-arr">→</div>
         </a>
+        <a href="https://leetcode.com/u/cyberbboyavjeet/" target="_blank" class="clink">
+          <div class="clink-icon">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M13.483 0a1.374 1.374 0 0 0-.961.438L7.116 6.226l-3.854 4.126a5.266 5.266 0 0 0-1.209 2.104 5.35 5.35 0 0 0-.125.513 5.527 5.527 0 0 0 .062 2.362 5.83 5.83 0 0 0 .349 1.017 5.938 5.938 0 0 0 1.271 1.818l4.277 4.193.039.038c2.248 2.165 5.852 2.133 8.063-.074l2.396-2.392c.54-.54.54-1.414.003-1.955a1.378 1.378 0 0 0-1.951-.003l-2.396 2.392a3.021 3.021 0 0 1-4.205.038l-.02-.019-4.276-4.193c-.652-.64-.972-1.469-.948-2.263a2.68 2.68 0 0 1 .066-.523 2.545 2.545 0 0 1 .619-1.164L9.13 8.114c1.058-1.134 3.204-1.27 4.43-.278l3.501 2.831c.593.48 1.461.387 1.94-.207a1.384 1.384 0 0 0-.207-1.943l-3.5-2.831c-.8-.647-1.766-1.045-2.774-1.202l2.015-2.158A1.384 1.384 0 0 0 13.483 0zm-2.866 12.815a1.38 1.38 0 0 0-1.38 1.382 1.38 1.38 0 0 0 1.38 1.382H20.79a1.38 1.38 0 0 0 1.38-1.382 1.38 1.38 0 0 0-1.38-1.382z"/></svg>
+          </div>
+          <div>
+            <div class="clink-label">LeetCode</div>
+            <div class="clink-val">cyberbboyavjeet</div>
+          </div>
+          <div class="clink-arr">→</div>
+        </a>
+        <a href="https://www.geeksforgeeks.org/profile/avjeetsmlpr" target="_blank" class="clink">
+          <div class="clink-icon">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M21.45 14.315c-.143.28-.334.532-.565.745a3.691 3.691 0 0 1-1.104.695 4.51 4.51 0 0 1-3.116-.016 3.79 3.79 0 0 1-2.135-2.078 3.571 3.571 0 0 1-.16-.677h3.679a.5.5 0 0 0 .5-.5v-1.568a.5.5 0 0 0-.5-.5h-3.679c.075-.25.181-.487.316-.706a3.79 3.79 0 0 1 2.135-1.372 4.51 4.51 0 0 1 3.116-.016c.406.143.773.367 1.104.695.231.213.422.465.565.745a.5.5 0 0 0 .434.254h1.523a.5.5 0 0 0 .468-.676A5.593 5.593 0 0 0 21.45 14.315zM2.552 14.315c.143.28.334.532.565.745.331.328.698.552 1.104.695a4.51 4.51 0 0 0 3.116-.016 3.79 3.79 0 0 0 2.135-2.078c.074-.22.127-.446.16-.677H5.953a.5.5 0 0 1-.5-.5v-1.568a.5.5 0 0 1 .5-.5h3.679a3.571 3.571 0 0 0-.316-.706 3.79 3.79 0 0 0-2.135-1.372 4.51 4.51 0 0 0-3.116-.016 3.691 3.691 0 0 0-1.104.695 2.659 2.659 0 0 0-.565.745.5.5 0 0 1-.434.254H.439a.5.5 0 0 1-.468-.676A5.593 5.593 0 0 1 2.552 14.315z"/></svg>
+          </div>
+          <div>
+            <div class="clink-label">GeeksforGeeks</div>
+            <div class="clink-val">avjeetsmlpr</div>
+          </div>
+          <div class="clink-arr">→</div>
+        </a>
+        <a href="https://www.hackerrank.com/profile/avjeetsinghk" target="_blank" class="clink">
+          <div class="clink-icon">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm-2-3.5l6-4.5-6-4.5v9z"/></svg>
+          </div>
+          <div>
+            <div class="clink-label">HackerRank</div>
+            <div class="clink-val">avjeetsinghk</div>
+          </div>
+          <div class="clink-arr">→</div>
+        </a>
       </div>
     </div>
   </div>
@@ -943,7 +1400,7 @@ footer{
   <span>© 2026 AVJEET KUMAR</span>
   <div class="footer-status">
     <div class="fsdot"></div>
-    <span>AVAILABLE FOR INTERNSHIP</span>
+    <span>AVAILABLE FOR OPPORTUNITIES</span>
   </div>
   <span>PRAYAGRAJ, IN</span>
 </footer>
@@ -993,6 +1450,43 @@ window.addEventListener('scroll',()=>{
     a.style.color = a.getAttribute('href')==='#'+cur ? 'var(--lime)' : '';
   });
 });
+// PDF Viewer Modal
+function openPDF(pdfPath, title) {
+  const modal = document.getElementById('pdfModal');
+  const titleEl = document.getElementById('pdfModalTitle');
+  const body = document.getElementById('pdfModalBody');
+  titleEl.textContent = title;
+  body.innerHTML = `<iframe src="${pdfPath}" title="${title}"></iframe>`;
+  modal.classList.add('active');
+  document.body.style.overflow = 'hidden';
+}
+function closePDF() {
+  const modal = document.getElementById('pdfModal');
+  const body = document.getElementById('pdfModalBody');
+  modal.classList.remove('active');
+  body.innerHTML = '';
+  document.body.style.overflow = '';
+}
+// Close on Escape key
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') closePDF();
+});
+// Close on backdrop click
+document.getElementById('pdfModal')?.addEventListener('click', e => {
+  if (e.target === e.currentTarget) closePDF();
+});
 </script>
+
+<!-- PDF Viewer Modal -->
+<div class="pdf-modal" id="pdfModal">
+  <div class="pdf-modal-inner">
+    <div class="pdf-modal-bar">
+      <span class="pdf-modal-title" id="pdfModalTitle">Certificate</span>
+      <button class="pdf-modal-close" onclick="closePDF()" title="Close">✕</button>
+    </div>
+    <div class="pdf-modal-body" id="pdfModalBody"></div>
+  </div>
+</div>
+
 </body>
 </html>
